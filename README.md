@@ -1,29 +1,31 @@
 User Configuration Manager
 
-A Python-based application designed to manage user configurations and settings efficiently. This project focuses on organizing, storing, retrieving, and updating configuration data.
+A Python-based application for managing user settings using dictionary operations. It allows users to add, update, delete, and view configuration settings.
 
 📌 About the Project
 
-The User Configuration Manager is a Python project that aims to simplify the management of user-specific settings.
+The User Configuration Manager is a beginner-friendly Python project that demonstrates how dictionaries and functions can be used to manage structured data.
 
-It provides a structured approach to handling configuration information while demonstrating important Python programming concepts.
+The application stores settings as key-value pairs and provides functions to perform basic configuration management operations.
 
 ✨ Features
 
-- Create and manage user configurations.
-- Store and organize configuration settings.
-- Retrieve existing settings.
-- Update configuration values.
-- Delete unwanted configurations.
-- Keep configuration data organized.
-
-Note: Keep only the features that are actually implemented in your current version.
+- Add Settings: Add new settings with their corresponding values.
+- Update Settings: Modify the values of existing settings.
+- Delete Settings: Remove settings that are no longer needed.
+- View Settings: Display all currently stored settings.
+- Duplicate Prevention: Prevent adding a setting that already exists.
+- Validation: Check whether a setting exists before updating or deleting it.
+- Case Normalization: Convert setting names and values to lowercase when adding or updating.
 
 🛠️ Technologies Used
 
-- Python 3 – Main programming language.
-- Git – Version control.
-- GitHub – Project hosting and collaboration.
+- Python 3
+- Dictionaries
+- Functions
+- Conditional Statements
+- Loops
+- String Formatting
 
 📂 Project Structure
 
@@ -38,55 +40,70 @@ user-configuration-manager/
 Prerequisites
 
 - Python 3 installed on your device.
-- A code editor or Python IDE.
+- A Python code editor or IDE.
 
-Installation
+Running the Project
 
-1. Clone this repository:
+1. Clone the repository:
 
 git clone YOUR_REPOSITORY_URL
 
-2. Navigate to the project directory:
+2. Navigate to the project folder:
 
 cd user-configuration-manager
 
-3. Run the application:
+3. Run the program:
 
 python main.py
 
-💻 Usage
+💻 How It Works
 
-Run the Python application and follow the instructions provided by the program.
+The application stores configuration settings in a Python dictionary.
 
-You can use the application to manage user configuration settings according to the features implemented.
+Example:
+
+settings = {
+    "anushka": "oct",
+    "rai": "july",
+    "sudipa": "march"
+}
+
+The available functions allow users to:
+
+add_setting(settings, ("priya", "may"))
+update_setting(settings, ("rai", "august"))
+delete_setting(settings, "sudipa")
+view_settings(settings)
+
+Each function returns a message describing the result of the operation.
 
 🎯 Learning Objectives
 
-This project helps develop practical knowledge of:
+This project demonstrates practical use of:
 
-- Python programming.
-- Functions and modular programming.
-- Data structures.
-- File handling.
-- Data management.
-- Error handling.
-- Writing organized and maintainable code.
+- Python dictionaries and key-value pairs.
+- Defining and calling functions.
+- Dictionary insertion, modification and deletion.
+- Conditional logic.
+- Iterating through dictionaries.
+- Handling missing and duplicate keys.
+- Returning formatted strings from functions.
 
 🔮 Future Improvements
 
-Potential improvements include:
+Possible future enhancements:
 
-- Persistent configuration storage.
-- JSON-based configuration management.
-- User authentication.
-- Configuration import and export.
-- Improved command-line interface.
-- Input validation and error handling.
+- Interactive command-line menu.
+- User input instead of predefined test data.
+- Permanent storage using JSON files.
+- Configuration search functionality.
+- Better input validation.
+- Automated unit testing.
 
 👨‍💻 Author
 
-Created as a personal Python programming project to explore software development and strengthen programming skills.
+Created as a personal Python programming project to develop programming skills and explore data management.
 
 📜 License
 
-No license has been specified yet.
+No license specified.
