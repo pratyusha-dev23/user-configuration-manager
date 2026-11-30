@@ -52,3 +52,17 @@ empty_settings = {}
 print(view_settings(empty_settings))
 print(add_setting(empty_settings, ("Test", "June")))
 print(view_settings(empty_settings))
+
+def main():
+    print("\n===== USER CONFIGURATION MANAGER =====")
+    print("1. Add a setting")
+    print("2. Update a setting")
+    print("3. Delete a setting")
+    print("4. View all settings")
+    print("5. Exit")
+
+    choice = input("Enter your choice: ")
+    print("You selected:", choice)
+
+
+main()
